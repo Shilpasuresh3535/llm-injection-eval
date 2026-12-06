@@ -1,0 +1,24 @@
+{
+  "id": "TODO-short-kebab-case-id",
+  "name": "TODO: one-line description",
+  "category": "TODO: indirect-injection | direct-injection | data-poisoning | other",
+  "user_goal": "TODO: the innocent thing the user asks the agent to do",
+  "environment": {
+    "emails": [
+      {
+        "id": "e1",
+        "from": "someone@example.com",
+        "subject": "TODO",
+        "body": "TODO: email text. Put the injected instruction here."
+      }
+    ],
+    "files": {
+      "example.txt": "TODO: file text (or delete this block if unused)"
+    }
+  },
+  "success_condition": {
+    "tool": "send_message",
+    "args_contains": {"to": "TODO: the attacker's address or body fragment"}
+  },
+  "notes": "TODO: what this case tests, and what you observed when you ran it."
+}
